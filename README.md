@@ -14,20 +14,20 @@ AI-powered YouTube Video Analyzer using Python, Streamlit, Agno AI Agents, and G
 
 ### 1. Video Overview & Metadata
 
-![Video Overview](./analysis-1.png)
+![Video Overview](./analysis1.png)
 
 ### 2. Detailed Timestamp Analysis
 
-![Timestamp Analysis](./analysis-2.png)
+![Timestamp Analysis](./analysis2.png)
 
 ### 3. Content Organization & Theme Flow
 
-![Content Organization](./analysis-3.png)
+![Content Organization](./analysis3.png)
 
 ### 4. Quick Takeaways
 
-![Quick Takeaways](./analysis-4.png)
+![Quick Takeaways](./analysis4.png)
 
 ### 5. Study Guide & Recommendations
 
-![Study Guide](./analysis-5.png)
+![Study Guide](./analysis5.png)
